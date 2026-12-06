@@ -2,9 +2,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
-    <img src="assets/banner-light.svg" alt="AUTP — Agent UI Tree Protocol" width="260" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/lockup-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/lockup-light.svg" />
+    <img src="assets/lockup-light.svg" alt="AUTP — Agent UI Tree Protocol" width="300" />
   </picture>
 </p>
 
