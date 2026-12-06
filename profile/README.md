@@ -1,25 +1,27 @@
-# Agent UI Tree Protocol (AUTP)
-
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/lockup-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/lockup-light.svg" />
-    <img src="assets/lockup-light.svg" alt="AUTP — Agent UI Tree Protocol" width="300" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/autp-logo-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/autp-logo-light.svg" />
+    <img src="assets/autp-logo-light.svg" alt="AUTP — Agent UI Tree Protocol" width="76" />
   </picture>
 </p>
 
+<h1 align="center">Agent UI Tree Protocol (AUTP)</h1>
+
 <p align="center">
-  <strong>An open, transport-agnostic, framework-agnostic protocol for semantic UI perception and safe node-scoped actions by LLM agents</strong>
+  An open, transport-agnostic, framework-agnostic protocol for semantic UI perception and safe node-scoped actions by LLM agents
 </p>
 
 <p align="center">
-  <a href="https://github.com/autp-protocol/autp/blob/main/spec/autp-v0.1.md">Specification</a> |
-  <a href="https://github.com/autp-protocol/autp/blob/main/schema/ui-tree.schema.json">JSON Schema</a> |
-  <a href="https://github.com/autp-protocol/autp#packages">SDKs</a> |
-  <a href="https://github.com/autp-protocol/autp-bench">Benchmarks</a> |
-  <a href="https://github.com/autp-protocol/.github/blob/main/CONTRIBUTING.md">Contributing</a> |
+  <a href="https://github.com/autp-protocol/autp/blob/main/spec/autp-v0.1.md">Specification</a> ·
+  <a href="https://github.com/autp-protocol/autp/blob/main/schema/ui-tree.schema.json">JSON Schema</a> ·
+  <a href="https://github.com/autp-protocol/autp#packages">SDKs</a> ·
+  <a href="https://github.com/autp-protocol/autp-bench">Benchmarks</a> ·
+  <a href="https://github.com/autp-protocol/.github/blob/main/CONTRIBUTING.md">Contributing</a> ·
   <a href="https://github.com/autp-protocol/.github/blob/main/CODE_OF_CONDUCT.md">Code of Conduct</a>
 </p>
+
+---
 
 The **Agent UI Tree Protocol (AUTP)** lets pure-text LLM agents and external harnesses perceive live application UI state and execute node-scoped semantic actions safely — without relying on brittle CSS selectors or pixel-guessing screenshots.
 
