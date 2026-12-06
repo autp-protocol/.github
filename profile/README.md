@@ -21,6 +21,10 @@
   <a href="https://github.com/autp-protocol/.github/blob/main/CODE_OF_CONDUCT.md">Code of Conduct</a>
 </p>
 
+<p align="center">
+  <strong>English</strong> · <a href="https://github.com/autp-protocol/.github/blob/main/profile/README.zh-CN.md">简体中文</a>
+</p>
+
 ---
 
 The **Agent UI Tree Protocol (AUTP)** lets pure-text LLM agents and external harnesses perceive live application UI state and execute node-scoped semantic actions safely — without relying on brittle CSS selectors or pixel-guessing screenshots.
