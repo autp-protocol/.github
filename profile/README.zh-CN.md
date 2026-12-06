@@ -33,7 +33,7 @@ AUTP 通过低 Token 的 **Compact DSL**（`# AUTP/0.1 rev=N`）、**乐观修�
 
 ## 快速开始
 
-- 阅读 [AUTP v0.1 协议规范（中文参考译本）](https://github.com/autp-protocol/autp/blob/main/spec/autp-v0.1.zh-CN.md)（[English Normative](https://github.com/autp-protocol/autp/blob/main/spec/autp-v0.1.md)）与机器可校验 [JSON Schema](https://github.com/autp-protocol/autp/blob/main/schema/ui-tree.schema.json)
+- 阅读 [AUTP v0.1 协议规范](https://github.com/autp-protocol/autp/blob/main/spec/autp-v0.1.zh-CN.md) 与机器可校验 [JSON Schema](https://github.com/autp-protocol/autp/blob/main/schema/ui-tree.schema.json)
 - 使用多语言官方 SDK 快速接入：
   - **TypeScript / JavaScript**：[`@autp/protocol`](https://github.com/autp-protocol/autp/tree/main/packages/protocol) 与 [`@autp/dom`](https://github.com/autp-protocol/autp/tree/main/packages/dom)（npm / JSR）
   - **Python**：[`autp`](https://github.com/autp-protocol/autp/tree/main/python)（PyPI，零依赖）
