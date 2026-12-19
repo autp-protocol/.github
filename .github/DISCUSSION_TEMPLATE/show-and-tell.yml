@@ -15,7 +15,7 @@ body:
       description: Tell us about what you've built or learned with AUTP
       placeholder: |
         Share details about:
-        - What you built (host integration, adapter, SDK, or benchmark)
+        - What you built (host integration, framework adapter, Site Recipe, OS backend, SDK, devtools plugin, or benchmark)
         - Which adoption level you used (Level 0 / 1 / 2)
         - What challenges you faced and what you learned
     validations:

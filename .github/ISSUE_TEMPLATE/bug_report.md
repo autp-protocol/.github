@@ -10,9 +10,9 @@ assignees: ''
 A clear and concise description of what the bug is.
 
 **Environment**
-- Package / component (e.g. `@autp/protocol`, `@autp/dom`, `autp` Python/Rust, `autp-bench`):
+- Package / component (e.g. `@autp/protocol`, `@autp/dom`, `autp` Python/Rust, `@autp/mcp`, `@autp/bridge`, `autp-browser`, `@autp/react`/`@autp/vue`/`@autp/electron`/`@autp/tauri`, `autp-osd`, `@autp/linter`/`autp-vscode`, `autp-bench`):
 - Version or commit SHA:
-- OS / Runtime (Node, Python, Rust, Browser):
+- OS / Runtime (Node, Python, Rust, Browser, Android/ADB, IDE):
 
 **To Reproduce**
 Steps to reproduce the behavior:

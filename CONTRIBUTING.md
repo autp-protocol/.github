@@ -5,9 +5,15 @@ Thank you for your interest in contributing to the **Agent UI Tree Protocol (AUT
 ## How to Contribute
 
 ### Issues and Proposals
-- For bugs, SDK improvements, schema fixes, or actionable benchmark tasks, please open an issue in the relevant repository:
+- For bugs, SDK improvements, schema fixes, or actionable tasks, please open an issue in the relevant repository:
   - Protocol specification, JSON Schema, `@autp/protocol`, `@autp/dom`, Python SDK, or Rust crate: [`autp-protocol/autp`](https://github.com/autp-protocol/autp/issues)
+  - Local WebSocket Bridge (`@autp/bridge`), MCP server (`@autp/mcp`), or CLI (`@autp/cli`): [`autp-protocol/autp-mcp`](https://github.com/autp-protocol/autp-mcp/issues)
+  - Chrome/Edge MV3 extension, Tampermonkey userscript, `@autp/web-runtime`, or Site Recipes (`@autp/recipes`): [`autp-protocol/autp-browser`](https://github.com/autp-protocol/autp-browser/issues)
+  - Host SDK (`@autp/host`) and React, Vue, Electron, or Tauri 2 adapters: [`autp-protocol/autp-adapters`](https://github.com/autp-protocol/autp-adapters/issues)
+  - Rust native accessibility hosts (`autp-osd`, Windows UIA, Android ADB, macOS AX, Linux AT-SPI2): [`autp-protocol/autp-os`](https://github.com/autp-protocol/autp-os/issues)
+  - Static linter (`@autp/linter`), live Web Inspector (`@autp/inspector-ui`), or VS Code extension (`autp-vscode`): [`autp-protocol/autp-devtools`](https://github.com/autp-protocol/autp-devtools/issues)
   - Benchmarks, offline Web apps, evaluation runners, or reproducibility issues: [`autp-protocol/autp-bench`](https://github.com/autp-protocol/autp-bench/issues)
+  - Official website and live `@autp/dom` playground: [`autp-protocol/autp-protocol.github.io`](https://github.com/autp-protocol/autp-protocol.github.io/issues)
 - Please search existing issues before creating a new one to avoid duplicates.
 
 ### Pull Requests
@@ -40,7 +46,8 @@ We welcome pull requests across all repositories in this organization. When subm
 
 ### Protocol & SDK Consistency
 - Changes to AUTP v0.1 data structures, Compact DSL syntax, or risk policy semantics should clearly note whether they are backwards-compatible or breaking.
-- Preserve deterministic behavior and zero-secret defaults in all benchmark runners and configs (load API keys strictly from environment variables).
+- Changes to the local Bridge wire contract (`docs/bridge-wire-spec.md`) should remain aligned across `autp-mcp`, `autp-browser`, `autp-adapters`, `autp-os`, and `autp-devtools`.
+- Preserve deterministic behavior and zero-secret defaults in all benchmark runners, bridge configs, and host examples (load API keys and bridge tokens from environment variables or local discovery files, never commit secrets).
 
 ### Security
 - Follow security best practices, validate untrusted inputs, and respect host action risk boundaries (`read` / `reversible` / `confirm` / `destructive`).

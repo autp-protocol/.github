@@ -30,8 +30,12 @@ body:
       description: What aspect of AUTP does this idea relate to? (Select all that apply)
       options:
         - label: Protocol Specification
-        - label: Level 0 DOM Compiler (@autp/dom)
-        - label: Multi-Language SDKs (TS / Python / Rust)
+        - label: Core SDKs & Level 0 DOM Compiler (@autp/protocol, @autp/dom, Python, Rust)
+        - label: MCP Server, Local Bridge & CLI (autp-mcp)
+        - label: Browser Extension, Userscript & Site Recipes (autp-browser)
+        - label: Framework & Desktop Adapters (autp-adapters)
+        - label: Native OS & Mobile Accessibility Hosts (autp-os)
+        - label: DevTools — Linter, Inspector & VS Code Extension (autp-devtools)
         - label: AUTP-Bench & Evaluation
-        - label: Documentation
+        - label: Website & Documentation
         - label: Other

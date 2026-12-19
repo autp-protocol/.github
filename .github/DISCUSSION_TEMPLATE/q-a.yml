@@ -17,10 +17,14 @@ body:
       description: What area is your question about? Select all that apply.
       options:
         - label: Protocol Specification
-        - label: SDK Usage
-        - label: Host Integration (Level 0 / 1 / 2)
+        - label: Core SDK Usage (TS / Python / Rust)
+        - label: MCP Server, Local Bridge & CLI (autp-mcp)
+        - label: Browser Extension, Userscript & Site Recipes (autp-browser)
+        - label: Host Integration & Framework Adapters (Level 0 / 1 / 2)
+        - label: Native OS & Mobile Accessibility Hosts (autp-os)
+        - label: DevTools — Linter, Inspector & VS Code Extension (autp-devtools)
         - label: AUTP-Bench
-        - label: Documentation
+        - label: Website & Documentation
         - label: Other
 
   - type: textarea
