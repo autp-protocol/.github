@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://autp-protocol.github.io/">Website</a> ·
+  <a href="https://autp.dev/">Website</a> ·
   <a href="https://github.com/autp-protocol/autp/blob/main/spec/autp-v0.1.md">Specification</a> ·
   <a href="https://github.com/autp-protocol/autp/blob/main/schema/ui-tree.schema.json">JSON Schema</a> ·
   <a href="https://github.com/autp-protocol/autp#packages">SDKs</a> ·
@@ -35,7 +35,7 @@ AUTP bridges real-time tree perception and typed domain actions through a token-
 
 ## Getting Started
 
-- Try the interactive `@autp/dom` playground on the [official website](https://autp-protocol.github.io/), or read the [AUTP v0.1 Specification](https://github.com/autp-protocol/autp/blob/main/spec/autp-v0.1.md) and machine-validated [JSON Schema](https://github.com/autp-protocol/autp/blob/main/schema/ui-tree.schema.json)
+- Try the interactive `@autp/dom` playground on the [official website](https://autp.dev/), or read the [AUTP v0.1 Specification](https://github.com/autp-protocol/autp/blob/main/spec/autp-v0.1.md) and machine-validated [JSON Schema](https://github.com/autp-protocol/autp/blob/main/schema/ui-tree.schema.json)
 - Connect an LLM agent (Claude Code, Cursor, Antigravity IDE, or CLI) to live apps via [`autp-mcp`](https://github.com/autp-protocol/autp-mcp) (`@autp/mcp`, `@autp/bridge`, `@autp/cli`), paired with [`autp-browser`](https://github.com/autp-protocol/autp-browser) for existing web pages or [`autp-os`](https://github.com/autp-protocol/autp-os) for native desktop and Android UIs
 - Build directly with our multi-language core SDKs and framework adapters:
   - **TypeScript / JavaScript**: [`@autp/protocol`](https://github.com/autp-protocol/autp/tree/main/packages/protocol) and [`@autp/dom`](https://github.com/autp-protocol/autp/tree/main/packages/dom) (npm / JSR), plus React, Vue, Electron, and Tauri 2 bindings in [`autp-adapters`](https://github.com/autp-protocol/autp-adapters)
@@ -60,7 +60,7 @@ AUTP bridges real-time tree perception and typed domain actions through a token-
 
 - [`autp-devtools`](https://github.com/autp-protocol/autp-devtools) — Static Agent-Readiness linter (`@autp/linter`), live Web Inspector (`@autp/inspector-ui`), and VS Code / Cursor / Antigravity extension (`autp-vscode`)
 - [`autp-bench`](https://github.com/autp-protocol/autp-bench) — Reproducible, interface-controlled dual-track GUI agent benchmark (Desktop & Web tracks), offline local Web apps, evaluation runners, and publication snapshots
-- [`autp-protocol.github.io`](https://github.com/autp-protocol/autp-protocol.github.io) — Official website (<https://autp-protocol.github.io/>) with bilingual docs and a live `@autp/dom` playground
+- [`autp-protocol.github.io`](https://github.com/autp-protocol/autp-protocol.github.io) — Official website (<https://autp.dev/>) with bilingual docs and a live `@autp/dom` playground
 - [`.github`](https://github.com/autp-protocol/.github) — Organization profile, community health guidelines, security policy, and default issue/PR templates
 
 ### Reference Host Application

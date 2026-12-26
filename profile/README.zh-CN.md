@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://autp-protocol.github.io/">官网</a> ·
+  <a href="https://autp.dev/">官网</a> ·
   <a href="https://github.com/autp-protocol/autp/blob/main/spec/autp-v0.1.zh-CN.md">协议规范</a> ·
   <a href="https://github.com/autp-protocol/autp/blob/main/schema/ui-tree.schema.json">JSON Schema</a> ·
   <a href="https://github.com/autp-protocol/autp/blob/main/README.zh-CN.md#%E5%A4%9A%E8%AF%AD%E8%A8%80%E5%8C%85">SDKs</a> ·
@@ -35,7 +35,7 @@ AUTP 通过低 Token 的 **Compact DSL**（`# AUTP/0.1 rev=N`）、**乐观修�
 
 ## 快速开始
 
-- 在[官方网站](https://autp-protocol.github.io/)体验在线 `@autp/dom` Playground，或阅读 [AUTP v0.1 协议规范](https://github.com/autp-protocol/autp/blob/main/spec/autp-v0.1.zh-CN.md)与机器可校验 [JSON Schema](https://github.com/autp-protocol/autp/blob/main/schema/ui-tree.schema.json)
+- 在[官方网站](https://autp.dev/)体验在线 `@autp/dom` Playground，或阅读 [AUTP v0.1 协议规范](https://github.com/autp-protocol/autp/blob/main/spec/autp-v0.1.zh-CN.md)与机器可校验 [JSON Schema](https://github.com/autp-protocol/autp/blob/main/schema/ui-tree.schema.json)
 - 通过 [`autp-mcp`](https://github.com/autp-protocol/autp-mcp/blob/main/README.zh-CN.md)（`@autp/mcp`、`@autp/bridge`、`@autp/cli`）将 Claude Code、Cursor、Antigravity IDE 或命令行接入实时应用，配合 [`autp-browser`](https://github.com/autp-protocol/autp-browser/blob/main/README.zh-CN.md) 连接现有网页，或配合 [`autp-os`](https://github.com/autp-protocol/autp-os/blob/main/README.zh-CN.md) 连接原生桌面与 Android 界面
 - 使用多语言官方 SDK 与框架适配器接入自研应用：
   - **TypeScript / JavaScript**：[`@autp/protocol`](https://github.com/autp-protocol/autp/tree/main/packages/protocol) 与 [`@autp/dom`](https://github.com/autp-protocol/autp/tree/main/packages/dom)（npm / JSR），以及 [`autp-adapters`](https://github.com/autp-protocol/autp-adapters/blob/main/README.zh-CN.md) 中的 React、Vue、Electron 与 Tauri 2 适配器
@@ -60,7 +60,7 @@ AUTP 通过低 Token 的 **Compact DSL**（`# AUTP/0.1 rev=N`）、**乐观修�
 
 - [`autp-devtools`](https://github.com/autp-protocol/autp-devtools/blob/main/README.zh-CN.md) — 静态 Agent-Readiness 检查器（`@autp/linter`）、实时网页检查器（`@autp/inspector-ui`）与 VS Code / Cursor / Antigravity 扩展（`autp-vscode`）
 - [`autp-bench`](https://github.com/autp-protocol/autp-bench/blob/main/README.zh-CN.md) — 可复现、接口受控的双轨道 GUI Agent 基准套件（桌面与 Web 轨道）、本地离线 Web 应用、评测 Runner 与论文快照
-- [`autp-protocol.github.io`](https://github.com/autp-protocol/autp-protocol.github.io) — 官方网站（<https://autp-protocol.github.io/>），包含双语介绍与在线 `@autp/dom` Playground
+- [`autp-protocol.github.io`](https://github.com/autp-protocol/autp-protocol.github.io) — 官方网站（<https://autp.dev/>），包含双语介绍与在线 `@autp/dom` Playground
 - [`.github`](https://github.com/autp-protocol/.github) — 组织主页、社区治理文档、安全策略与默认 Issue / PR 模板
 
 ### 参考宿主应用
